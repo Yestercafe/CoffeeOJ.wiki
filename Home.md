@@ -1,3 +1,3 @@
 Welcome to the CoffeeOJ wiki!
 
-- [APIs](/Yescafe/CoffeeOJ/wiki/APIs)
+- [RESTful APIs](/Yescafe/CoffeeOJ/wiki/APIs)
