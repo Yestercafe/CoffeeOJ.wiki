@@ -93,7 +93,7 @@
 | judger_info | string | 判题机返回信息                       |
 | created_at  | int    |                                      |
 
-**判题机返回状态，即提交状态（详见 [CoffeeOJ-judge/src/models/submission.rs at master · Yescafe/CoffeeOJ-judge · GitHub](https://github.com/Yescafe/CoffeeOJ-judge/blob/master/src/models/submission.rs#L16)）：**
+**判题机返回状态，即提交状态（详见 [CoffeeOJ-judge/src/models/submission.rs at master · Yestercafe/CoffeeOJ-judge · GitHub](https://github.com/Yestercafe/CoffeeOJ-judge/blob/master/src/models/submission.rs#L16)）：**
 
 - Accepted = 0：正确
 - WrongAnswer = 1：答案错误
